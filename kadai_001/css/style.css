@@ -1,0 +1,84 @@
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    max-width: 1080px;
+    margin: 0 auto;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    --Large: 34px;
+    --large: 24px;
+    --normal: 16px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--Large);
+    margin: 0 var(--normal);
+}
+nav {margin-right: var(--normal);}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {margin-left: var(--large);}
+header a {
+    color: black;
+    text-decoration: none;
+}
+#site-title {
+    border: 1px solid black;
+    padding: 0 var(--normal);
+}
+#main-visual img {
+    max-height: 800px;
+    width: 100%;
+}
+h2 {
+    font-size: var(--Large);
+    font-weight: bold;
+    text-align: center;
+}
+h3 {font-size: var(--large);}
+#about, 
+#works {margin: var(--Large) var(--normal);}
+#about > div {
+    display: flex;
+    justify-content: space-around;
+}
+#about-image, 
+#about-description {margin: auto var(--normal);}
+#about-image img{
+    border-radius: 144px;
+}
+#works > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.figure {
+    max-width: 30%;
+}
+.figure img {
+    width: 100%;
+}
+footer {
+    margin: auto var(--normal);
+    text-align: center;
+    font-size: var(--normal);
+}
+
+@media screen and (max-width: 767px) {
+    header {
+        font-size: var(--large);
+    }
+    nav ul li {margin-left: 10px;}
+    #about > div, #works > div {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .figure {
+        max-width: 100%;
+    }
+}
