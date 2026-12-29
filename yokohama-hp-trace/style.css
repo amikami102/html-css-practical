@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+    --divider: 1px solid gray;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header ul {
+    display: flex;
+    list-style: none;
+    align-items: baseline;
+}
+header ul li {
+    padding: 0 10px;
+}
+header ul li + li {
+    border-left: var(--divider);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+nav ul li{
+    padding: 0 10px;
+}
+nav ul li + li {
+    border-left: var(--divider);
+}
+nav ul li:first-of-type {
+    border-left: var(--divider);
+}
+nav ul li:last-of-type {
+    border-right: var(--divider);
+}
